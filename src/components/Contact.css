@@ -1,0 +1,250 @@
+
+/* =========================================
+   CONTACT SECTION
+   LUXURY MEDICAL DESIGN
+========================================= */
+
+.contact {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 120px 24px 70px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 8% 15%,
+      rgba(184, 154, 101, 0.075),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 92% 85%,
+      rgba(23, 54, 93, 0.045),
+      transparent 38%
+    ),
+    var(--background-color);
+}
+
+/* Decorative background */
+
+.contact::before,
+.contact::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 260px;
+  height: 260px;
+  border: 1px solid rgba(184, 154, 101, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.contact::before {
+  top: 45px;
+  inset-inline-start: -170px;
+}
+
+.contact::after {
+  bottom: 25px;
+  inset-inline-end: -175px;
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.contact__container {
+  position: relative;
+  width: 100%;
+  max-width: 1160px;
+  margin-inline: auto;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.contact__intro {
+  max-width: 700px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.contact__eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--accent-color);
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.contact__title {
+  margin: 0;
+  color: var(--primary-color);
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 800;
+  line-height: 1.55;
+  letter-spacing: -0.5px;
+}
+
+/* Gold divider */
+
+.contact__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  height: 2px;
+  margin: 14px auto 16px;
+  background: var(--border-color);
+}
+
+.contact__divider span {
+  width: 42px;
+  height: 3px;
+  background: var(--accent-color);
+  border-radius: 3px;
+}
+
+.contact__description {
+  max-width: 570px;
+  margin: 0 auto;
+  color: var(--muted-color);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+/* =========================================
+   CLINIC CARDS
+========================================= */
+
+.contact__clinics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* =========================================
+   CLOSING NOTE
+========================================= */
+
+.contact__note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 35px;
+}
+
+.contact__note p {
+  margin: 0;
+  color: var(--muted-color);
+  font-size: 12px;
+  line-height: 2;
+  text-align: center;
+}
+
+.contact__note-line {
+  width: 28px;
+  height: 1px;
+  flex-shrink: 0;
+  background: var(--accent-color);
+  opacity: 0.6;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .contact {
+    padding: 90px 22px 75px;
+  }
+
+  .contact__intro {
+    margin-bottom: 45px;
+  }
+
+  .contact__clinics {
+    gap: 20px;
+  }
+
+  .contact__note {
+    margin-top: 35px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 680px) {
+  .contact {
+    padding: 75px 20px 65px;
+  }
+
+  .contact__intro {
+    margin-bottom: 36px;
+  }
+
+  .contact__title {
+    font-size: 25px;
+    line-height: 1.7;
+  }
+
+  .contact__description {
+    font-size: 13px;
+    line-height: 2.2;
+  }
+
+  .contact__clinics {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .contact__note {
+    margin-top: 34px;
+    gap: 10px;
+  }
+
+  .contact__note p {
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .contact {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .contact__title {
+    font-size: 23px;
+  }
+
+  .contact__eyebrow {
+    font-size: 9px;
+    letter-spacing: 2.5px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .contact *,
+  .contact *::before,
+  .contact *::after {
+    scroll-behavior: auto !important;
+  }
+}

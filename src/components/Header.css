@@ -1,0 +1,464 @@
+
+/* =========================================
+   HEADER - PREMIUM MEDICAL EDITORIAL
+========================================= */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  width: 100%;
+
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid #e9edf2;
+  box-shadow: 0 3px 18px rgba(23, 54, 93, 0.045);
+
+  direction: rtl;
+
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+/* =========================================
+   HEADER CONTAINER
+========================================= */
+
+.header-container {
+  box-sizing: border-box;
+
+  width: 100%;
+  max-width: 1440px;
+  min-height: 88px;
+
+  margin: 0 auto;
+  padding: 14px clamp(12px, 4vw, 64px);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: clamp(8px, 2vw, 24px);
+}
+
+/* =========================================
+   BRAND
+========================================= */
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+
+  flex: 1 1 auto;
+  min-width: 0;
+
+  gap: 5px;
+  text-decoration: none;
+}
+
+.brand-name {
+  display: block;
+  max-width: 100%;
+
+  color: #17365d;
+
+  font-size: clamp(11px, 3.5vw, 18px);
+  font-weight: 750;
+  line-height: 1.5;
+  letter-spacing: -0.25px;
+
+  white-space: nowrap;
+
+  transition: color 0.25s ease;
+}
+
+.brand-description {
+  max-width: 100%;
+
+  color: #a98b5e;
+
+  font-size: clamp(7px, 2vw, 10px);
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 1.15px;
+
+  white-space: nowrap;
+}
+
+.brand:hover .brand-name {
+  color: #a98b5e;
+}
+
+/* =========================================
+   DESKTOP NAVIGATION
+========================================= */
+
+.main-navigation {
+  display: none;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: clamp(16px, 2vw, 30px);
+
+  padding: 0;
+  margin: 0;
+
+  list-style: none;
+}
+
+.nav-list li {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.nav-list a {
+  position: relative;
+  display: inline-block;
+
+  padding: 10px 0;
+
+  color: #17365d;
+
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.7;
+
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: color 0.25s ease;
+}
+
+.nav-list a::after {
+  content: "";
+
+  position: absolute;
+  right: 0;
+  bottom: 3px;
+
+  width: 0;
+  height: 2px;
+
+  background: #c5a879;
+  border-radius: 2px;
+
+  transition: width 0.25s ease;
+}
+
+.nav-list a:hover {
+  color: #a98b5e;
+}
+
+.nav-list a:hover::after {
+  width: 100%;
+}
+
+/* =========================================
+   CONSULTATION BUTTON
+========================================= */
+
+.header-actions {
+  display: none;
+}
+
+.consultation-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 44px;
+  padding: 10px 20px;
+
+  border: 1px solid #c5a879;
+  border-radius: 7px;
+
+  background: #c5a879;
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.consultation-button:hover {
+  background: #ad8d5d;
+  border-color: #ad8d5d;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 6px 16px rgba(173, 141, 93, 0.2);
+}
+
+.consultation-arrow {
+  font-size: 17px;
+  line-height: 1;
+
+  transition: transform 0.25s ease;
+}
+
+.consultation-button:hover .consultation-arrow {
+  transform: translateX(-3px);
+}
+
+/* =========================================
+   MOBILE MENU BUTTON
+========================================= */
+
+.mobile-menu-button {
+  flex: 0 0 auto;
+  flex-shrink: 0;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  min-width: 76px;
+  min-height: 42px;
+
+  padding: 9px 13px;
+
+  border: 1px solid #e1e6ed;
+  border-radius: 7px;
+
+  background: #ffffff;
+  color: #17365d;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  white-space: nowrap;
+  cursor: pointer;
+
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.mobile-menu-button:hover {
+  background: #f7f8fa;
+  border-color: #c5a879;
+}
+
+.mobile-menu-label {
+  line-height: 1;
+}
+
+/* =========================================
+   HAMBURGER ICON
+========================================= */
+
+.menu-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 5px;
+
+  width: 19px;
+  height: 19px;
+
+  flex-shrink: 0;
+}
+
+.menu-icon span {
+  display: block;
+
+  width: 19px;
+  height: 2px;
+
+  background: #17365d;
+  border-radius: 2px;
+
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.menu-icon.open span:first-child {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-icon.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-icon.open span:last-child {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* =========================================
+   TABLET AND DESKTOP
+========================================= */
+
+@media (min-width: 1100px) {
+  .header-container {
+    min-height: 92px;
+  }
+
+  .main-navigation {
+    display: block;
+  }
+
+  .header-actions {
+    display: block;
+  }
+
+  .mobile-menu-button {
+    display: none;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .header-container {
+    min-height: 74px;
+    padding: 12px 14px;
+    gap: 10px;
+  }
+
+  .brand {
+    gap: 3px;
+  }
+
+  .brand-name {
+    font-size: 11px;
+    letter-spacing: -0.35px;
+  }
+
+  .brand-description {
+    font-size: 7px;
+    letter-spacing: 0.7px;
+  }
+
+  .mobile-menu-button {
+    min-width: 68px;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY - REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-name,
+  .nav-list a,
+  .nav-list a::after,
+  .consultation-button,
+  .consultation-arrow,
+  .mobile-menu-button,
+  .menu-icon span {
+    transition: none;
+  }
+
+  .consultation-button:hover {
+    transform: none;
+  }
+}
+
+/* =========================================
+   LANGUAGE SWITCH
+========================================= */
+
+.header-actions,
+.mobile-header-actions {
+  align-items: center;
+  gap: 12px;
+}
+
+.header-actions {
+  display: none;
+}
+
+.mobile-header-actions {
+  display: flex;
+  flex: 0 0 auto;
+}
+
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 42px;
+  height: 40px;
+  padding: 0 10px;
+
+  border: 1px solid #e5dfd3;
+  border-radius: 7px;
+
+  background: #ffffff;
+  color: #a98b5e;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.8px;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.language-switch:hover {
+  background: #f8f5ef;
+  border-color: #c5a879;
+  color: #17365d;
+}
+
+.language-switch:focus-visible {
+  outline: 2px solid #c5a879;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   DESKTOP HEADER ACTIONS
+========================================= */
+
+@media (min-width: 1100px) {
+  .header-actions {
+    display: flex;
+  }
+
+  .mobile-header-actions {
+    display: none;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .language-switch {
+    transition: none;
+  }
+}

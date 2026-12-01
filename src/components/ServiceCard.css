@@ -1,0 +1,260 @@
+
+/* ========================================
+   SERVICE CARD
+======================================== */
+
+.service-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+
+  height: 100%;
+  min-width: 0;
+
+  background-color: #ffffff;
+  border: 1px solid #e9edf2;
+  border-radius: 18px;
+  overflow: hidden;
+
+  box-shadow:
+    0 5px 22px rgba(23, 54, 93, 0.045);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+
+  animation: service-card-enter 0.55s ease both;
+}
+
+/* ========================================
+   CARD ENTRANCE ANIMATION
+======================================== */
+
+@keyframes service-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================================
+   SERVICE IMAGE
+======================================== */
+
+.service-card-image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: #eef1f5;
+}
+
+.service-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.7s ease;
+}
+
+/* ========================================
+   CARD CONTENT
+======================================== */
+
+.service-card-content {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  padding: 26px 26px 30px;
+}
+
+/* ========================================
+   PERSIAN CARD
+======================================== */
+
+.service-card--fa .service-card-content {
+  direction: rtl;
+  text-align: right;
+}
+
+/* ========================================
+   ENGLISH CARD
+======================================== */
+
+.service-card--en .service-card-content {
+  direction: ltr;
+  text-align: left;
+}
+
+/* ========================================
+   SERVICE TITLE
+======================================== */
+
+.service-card-title {
+  margin: 0 0 19px;
+
+  color: #17365d;
+
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 1.85;
+}
+
+/* ========================================
+   GOLD ACCENT
+======================================== */
+
+.service-card-title::after {
+  content: "";
+
+  display: block;
+
+  width: 38px;
+  height: 2px;
+
+  margin-top: 11px;
+
+  background-color: #c5a879;
+  border-radius: 2px;
+}
+
+/* PERSIAN ACCENT */
+
+.service-card--fa .service-card-title::after {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+/* ENGLISH ACCENT */
+
+.service-card--en .service-card-title::after {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+/* ========================================
+   SERVICE DESCRIPTION
+======================================== */
+
+.service-card-description {
+  margin: 0;
+
+  color: #647080;
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 2.15;
+}
+
+/* ========================================
+   HOVER EFFECT
+======================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .service-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #d8c7a9;
+
+    box-shadow:
+      0 16px 38px rgba(23, 54, 93, 0.10);
+  }
+
+  .service-card:hover .service-card-image img {
+    transform: scale(1.045);
+  }
+
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 992px) {
+
+  .service-card-content {
+    padding: 23px 22px 26px;
+  }
+
+  .service-card-title {
+    font-size: 17px;
+  }
+
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+  .service-card {
+    border-radius: 16px;
+  }
+
+  .service-card-image {
+    aspect-ratio: 16 / 10;
+  }
+
+  .service-card-content {
+    padding: 21px 20px 24px;
+  }
+
+  .service-card-title {
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+  }
+
+  .service-card-description {
+    font-size: 14px;
+    line-height: 2;
+  }
+
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 380px) {
+
+  .service-card-content {
+    padding: 19px 17px 22px;
+  }
+
+  .service-card-title {
+    font-size: 16px;
+  }
+
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .service-card,
+  .service-card-image img {
+    animation: none;
+    transition: none;
+  }
+
+  .service-card:hover,
+  .service-card:hover .service-card-image img {
+    transform: none;
+  }
+
+}

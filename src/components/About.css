@@ -1,0 +1,530 @@
+
+/* ========================================
+   ABOUT SECTION
+======================================== */
+
+.about-section {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 110px 24px;
+  background: #f7f8fa;
+}
+
+.about-container {
+  box-sizing: border-box;
+
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+
+  gap: clamp(50px, 7vw, 100px);
+
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* ========================================
+   ABOUT CONTENT
+======================================== */
+
+.about-content {
+  min-width: 0;
+  text-align: right;
+}
+
+.about-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  direction: rtl;
+}
+
+.about-eyebrow {
+  color: #a98b5e;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.8;
+  direction: inherit;
+}
+
+.about-index {
+  display: none;
+}
+
+.about-content h2 {
+  max-width: 570px;
+  margin: 0;
+
+  color: #17365d;
+  font-size: clamp(29px, 3.2vw, 42px);
+  font-weight: 800;
+  line-height: 1.9;
+}
+
+.about-content h2 span {
+  display: block;
+  color: #a98b5e;
+}
+
+.about-divider {
+  display: block;
+  width: 62px;
+  height: 3px;
+  margin: 22px 0 26px;
+
+  border-radius: 3px;
+  background: #c5a879;
+}
+
+.about-content h3 {
+  margin: 0 0 5px;
+
+  color: #17365d;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.9;
+}
+
+.about-description {
+  margin: 0 0 20px;
+
+  color: #a98b5e;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 2;
+}
+
+.about-text {
+  max-width: 570px;
+  margin: 0 0 30px;
+
+  color: #596575;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 2.4;
+  text-align: justify;
+}
+
+/* ========================================
+   PROFESSIONAL DETAILS
+======================================== */
+
+.about-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+
+  margin-bottom: 30px;
+  border-top: 1px solid #e3e7ec;
+}
+
+.about-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+
+  padding: 16px 0;
+  border-bottom: 1px solid #e3e7ec;
+}
+
+.about-detail-number {
+  flex: 0 0 38px;
+
+  color: #c5a879;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 2;
+  direction: rtl;
+}
+
+.about-detail h4 {
+  margin: 0 0 3px;
+
+  color: #17365d;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+.about-detail p {
+  margin: 0;
+
+  color: #697586;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* ========================================
+   ABOUT BUTTON
+======================================== */
+
+.about-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 48px;
+  padding: 11px 23px;
+
+  border: 1px solid #c5a879;
+  border-radius: 6px;
+
+  background: #c5a879;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.about-button:hover {
+  background: #ad8d5d;
+  border-color: #ad8d5d;
+
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(173, 141, 93, 0.2);
+}
+
+.about-button span {
+  font-size: 18px;
+  transition: transform 0.25s ease;
+}
+
+.about-button:hover span {
+  transform: translateX(-3px);
+}
+
+.about-button:focus-visible {
+  outline: 3px solid rgba(197, 168, 121, 0.45);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   DOCTOR VISUAL
+======================================== */
+
+.about-visual {
+  position: relative;
+  min-width: 0;
+  padding: 0 0 26px 26px;
+
+  /* فقط دسکتاپ: انتقال تصویر به بالا */
+  transform: translateY(-100px);
+}
+
+/* IMAGE FRAME */
+
+.about-image-frame {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  overflow: hidden;
+
+  border-radius: 4px;
+  background: #e9edf2;
+
+  box-shadow: 0 20px 55px rgba(23, 54, 93, 0.13);
+}
+
+.about-image-frame img {
+  display: block;
+
+  width: 100%;
+  height: 560px;
+
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+/* IMAGE CAPTION */
+
+.about-image-caption {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 48px;
+
+  margin-top: 12px;
+  padding: 0 12px;
+
+  box-sizing: border-box;
+
+  background: #17365d;
+  color: #ffffff;
+}
+
+.about-image-caption span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  direction: ltr;
+  text-align: center;
+}
+
+/* COMPLETE GOLDEN FRAME */
+
+.about-image-decoration {
+  position: absolute;
+  z-index: 0;
+
+  top: -8px;
+  left: 18px;
+  right: -8px;
+  bottom: 76px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #c5a879;
+  pointer-events: none;
+}
+
+/* ========================================
+   ENGLISH VERSION
+======================================== */
+
+[dir="ltr"] .about-section {
+  direction: ltr;
+}
+
+[dir="ltr"] .about-content {
+  text-align: left;
+}
+
+[dir="ltr"] .about-heading {
+  justify-content: flex-start;
+  direction: ltr;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+[dir="ltr"] .about-eyebrow {
+  direction: ltr;
+  letter-spacing: 2.5px;
+}
+
+[dir="ltr"] .about-content h2 {
+  line-height: 1.5;
+}
+
+[dir="ltr"] .about-divider {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir="ltr"] .about-text {
+  text-align: left;
+}
+
+[dir="ltr"] .about-detail-number {
+  direction: ltr;
+}
+
+[dir="ltr"] .about-visual {
+  padding: 0 26px 26px 0;
+}
+
+[dir="ltr"] .about-image-decoration {
+  left: -8px;
+  right: 18px;
+}
+
+[dir="ltr"] .about-button:hover span {
+  transform: translateX(3px);
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+  .about-section {
+    padding: 80px 28px;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr 0.9fr;
+    gap: 38px;
+  }
+
+  .about-image-frame img {
+    height: 470px;
+  }
+
+  .about-content h2 {
+    font-size: 30px;
+  }
+
+  .about-content h3 {
+    font-size: 18px;
+  }
+
+  .about-text {
+    font-size: 14px;
+  }
+
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+  .about-section {
+    padding: 68px 20px;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .about-visual {
+    grid-row: 1;
+
+    width: 100%;
+    max-width: 430px;
+
+    margin: 0 auto;
+    padding: 0 0 20px 18px;
+
+    /* موبایل: بدون جابه‌جایی */
+    transform: none;
+  }
+
+  .about-image-frame img {
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 25%;
+  }
+
+  .about-image-caption {
+    min-height: 42px;
+    margin-top: 10px;
+    padding: 0 10px;
+  }
+
+  .about-image-caption span {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  /* GOLDEN FRAME - MOBILE */
+
+  .about-image-decoration {
+    top: -8px;
+    left: 12px;
+    right: -6px;
+    bottom: 62px;
+  }
+
+  .about-content {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+  }
+
+  .about-content h2 {
+    font-size: 28px;
+  }
+
+  .about-content h3 {
+    font-size: 19px;
+  }
+
+  .about-text {
+    font-size: 14px;
+    line-height: 2.3;
+  }
+
+  .about-button {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  /* ENGLISH MOBILE */
+
+  [dir="ltr"] .about-heading {
+    justify-content: flex-start;
+    padding-left: 20px;
+  }
+
+  [dir="ltr"] .about-visual {
+    padding: 0 18px 20px 0;
+  }
+
+  [dir="ltr"] .about-image-decoration {
+    left: -6px;
+    right: 12px;
+  }
+
+  [dir="ltr"] .about-content {
+    text-align: left;
+  }
+
+  [dir="ltr"] .about-content h2 {
+    line-height: 1.5;
+  }
+
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 380px) {
+
+  .about-section {
+    padding: 52px 16px;
+  }
+
+  .about-content h2 {
+    font-size: 25px;
+  }
+
+  .about-detail {
+    gap: 12px;
+  }
+
+  .about-detail p {
+    font-size: 12px;
+  }
+
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .about-button,
+  .about-button span {
+    transition: none;
+  }
+
+  .about-button:hover {
+    transform: none;
+  }
+
+}

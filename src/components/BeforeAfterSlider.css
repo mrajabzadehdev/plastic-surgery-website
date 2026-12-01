@@ -1,0 +1,352 @@
+
+/* =========================================
+   BEFORE / AFTER SLIDER
+========================================= */
+
+.before-after-slider {
+  --position: 50%;
+
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 11px;
+  background: #e9edf2;
+  isolation: isolate;
+  direction: ltr;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+/* IMAGES */
+
+.comparison-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+}
+
+.after-image {
+  z-index: 1;
+}
+
+.before-image {
+  z-index: 2;
+  clip-path: inset(0 calc(100% - var(--position)) 0 0);
+}
+
+/* IMAGE LABELS */
+
+.comparison-label {
+  position: absolute;
+  z-index: 3;
+  top: 20px;
+  padding: 10px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  pointer-events: none;
+}
+
+.before-label {
+  left: 20px;
+  background: rgba(23, 54, 93, 0.88);
+}
+
+.after-label {
+  right: 20px;
+  background: rgba(23, 54, 93, 0.88);
+}
+
+/* DIVIDER */
+
+.comparison-divider {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  bottom: 0;
+  left: var(--position);
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    rgba(197, 168, 121, 0.65),
+    #d8bd8d 35%,
+    #c5a879 65%,
+    rgba(197, 168, 121, 0.65)
+  );
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+/* HANDLE */
+
+.comparison-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: 54px;
+  height: 54px;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #d7bd91, #a98b5e);
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 600;
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.18),
+    0 0 0 5px rgba(197, 168, 121, 0.15);
+  transform: translate(-50%, -50%);
+}
+
+.comparison-handle span {
+  line-height: 1;
+}
+
+/* RANGE INPUT */
+
+.comparison-range {
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  direction: ltr;
+  touch-action: pan-y;
+}
+
+.comparison-range:focus-visible {
+  opacity: 1;
+  outline: 3px solid #17365d;
+  outline-offset: -5px;
+}
+
+.comparison-range:focus-visible::-webkit-slider-thumb {
+  opacity: 0.01;
+}
+
+.comparison-range:focus-visible::-moz-range-thumb {
+  opacity: 0.01;
+}
+
+/* =========================================
+   EXPAND BUTTON
+========================================= */
+
+.slider-expand-button {
+  position: absolute;
+  z-index: 5;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+  background: rgba(23, 54, 93, 0.88);
+  color: #ffffff;
+  font-size: 25px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.slider-expand-button:hover {
+  background: #c5a879;
+  transform: scale(1.06);
+}
+
+.slider-expand-button:focus-visible {
+  outline: 3px solid #c5a879;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   LIGHTBOX
+========================================= */
+
+.lightbox-overlay {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background: rgba(10, 18, 30, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: lightbox-fade-in 0.25s ease;
+}
+
+.lightbox-content {
+  position: relative;
+  width: min(100%, 1100px);
+  padding-top: 35px;
+  animation: lightbox-scale-in 0.3s ease;
+}
+
+/* CLOSE BUTTON */
+
+.lightbox-close-button {
+  position: absolute;
+  z-index: 10;
+  top: -8px;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(197, 168, 121, 0.5);
+  border-radius: 50%;
+  background: rgba(23, 54, 93, 0.95);
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.lightbox-close-button:hover {
+  background: #c5a879;
+  transform: rotate(90deg);
+}
+
+.lightbox-close-button:focus-visible {
+  outline: 3px solid #c5a879;
+  outline-offset: 3px;
+}
+
+/* LARGE SLIDER */
+
+.lightbox-slider {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: calc(100svh - 130px);
+  border: 1px solid rgba(197, 168, 121, 0.35);
+  border-radius: 12px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.4);
+}
+
+/* LIGHTBOX ANIMATIONS */
+
+@keyframes lightbox-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes lightbox-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .before-after-slider {
+    border-radius: 8px;
+  }
+
+  .comparison-label {
+    top: 12px;
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  .before-label {
+    left: 12px;
+  }
+
+  .after-label {
+    right: 12px;
+  }
+
+  .comparison-handle {
+    width: 46px;
+    height: 46px;
+    font-size: 22px;
+  }
+
+  .slider-expand-button {
+    right: 12px;
+    bottom: 12px;
+    width: 38px;
+    height: 38px;
+    font-size: 22px;
+  }
+
+  .lightbox-overlay {
+    padding: 14px;
+  }
+
+  .lightbox-content {
+    padding-top: 38px;
+  }
+
+  .lightbox-close-button {
+    top: -2px;
+    width: 36px;
+    height: 36px;
+    font-size: 27px;
+  }
+
+  .lightbox-slider {
+    border-radius: 8px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .comparison-divider,
+  .comparison-handle,
+  .slider-expand-button,
+  .lightbox-close-button {
+    transition: none;
+  }
+
+  .lightbox-overlay,
+  .lightbox-content {
+    animation: none;
+  }
+}

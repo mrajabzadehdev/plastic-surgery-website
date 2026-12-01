@@ -1,0 +1,605 @@
+
+/* =========================================
+   GALLERY SECTION
+   Dr. Mohammad Salehi
+========================================= */
+
+.gallery-section {
+  padding: 85px 24px;
+  background: #f7f8fa;
+  overflow: hidden;
+  scroll-margin-top: 160px;
+
+}
+
+.gallery-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.gallery-heading {
+  max-width: 760px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.gallery-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #a98b5e;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.gallery-heading h2 {
+  margin: 0 0 10px;
+  color: #17365d;
+  font-size: clamp(28px, 3.5vw, 36px);
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.gallery-heading h2 span {
+  color: #a98b5e;
+}
+
+.gallery-heading p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #687586;
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* =========================================
+   SURGICAL CASE SELECTOR
+========================================= */
+
+.gallery-cases {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto 24px;
+}
+
+.gallery-case-button {
+  position: relative;
+  min-width: 0;
+  padding: 7px;
+
+  border: 1px solid #e2e6ec;
+  border-radius: 12px;
+
+  background: #ffffff;
+  cursor: pointer;
+  text-align: center;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.gallery-case-thumbnail {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+
+  border-radius: 8px;
+  margin-bottom: 7px;
+
+  background: #eef1f5;
+
+  transition: transform 0.4s ease;
+}
+
+.gallery-case-title {
+  display: block;
+  color: #17365d;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+
+  transition: color 0.3s ease;
+}
+
+.gallery-case-button:hover {
+  border-color: #c5a879;
+  background: #fffefa;
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(23, 54, 93, 0.08);
+}
+
+.gallery-case-button.active {
+  border: 2px solid #c5a879;
+  background: #fffefa;
+
+  box-shadow:
+    0 6px 18px rgba(23, 54, 93, 0.1);
+}
+
+.gallery-case-button.active .gallery-case-thumbnail {
+  transform: scale(0.97);
+}
+
+.gallery-case-button.active .gallery-case-title {
+  color: #a98b5e;
+}
+
+.gallery-case-button:active {
+  transform: scale(0.97);
+}
+
+.gallery-case-button:focus-visible {
+  outline: 3px solid rgba(197, 168, 121, 0.45);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   SELECTED CASE BADGE
+========================================= */
+
+.gallery-selected-badge {
+  position: absolute;
+  top: 11px;
+  right: 11px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 22px;
+  height: 22px;
+
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+
+  background: #c5a879;
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  box-shadow:
+    0 3px 10px rgba(23, 54, 93, 0.2);
+
+  animation: badgeAppear 0.25s ease both;
+}
+
+@keyframes badgeAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================================
+   FEATURED SURGICAL CASE
+========================================= */
+
+.gallery-featured {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px;
+
+  border: 1px solid #e8ebef;
+  border-radius: 18px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 14px 40px rgba(23, 54, 93, 0.05),
+    0 3px 12px rgba(23, 54, 93, 0.025);
+}
+
+.gallery-featured-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 16px;
+  padding-bottom: 13px;
+
+  border-bottom: 1px solid #edf0f3;
+}
+
+.gallery-featured-heading > span {
+  display: flex;
+  flex: 0 0 36px;
+
+  width: 36px;
+  height: 36px;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(197, 168, 121, 0.5);
+  border-radius: 50%;
+
+  color: #a98b5e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.gallery-featured-heading h3 {
+  margin: 0;
+  color: #17365d;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+/* =========================================
+   BEFORE / AFTER SLIDER WRAPPER
+========================================= */
+
+.gallery-slider-wrapper {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 8px;
+
+  border: 1px solid #e8ebef;
+  border-radius: 13px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 5px 20px rgba(23, 54, 93, 0.045);
+
+  animation: galleryFadeIn 0.75s
+    cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* =========================================
+   PREMIUM GALLERY ANIMATION
+========================================= */
+
+@keyframes galleryFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(0.985);
+  }
+
+  65% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1.002);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* =========================================
+   DISCLAIMER
+========================================= */
+
+.gallery-disclaimer {
+  margin: 16px 0 0;
+  padding: 11px 14px;
+
+  border-right: 3px solid #c5a879;
+  border-radius: 5px;
+
+  background: #faf9f6;
+  color: #78818d;
+
+  font-size: 11px;
+  line-height: 2;
+}
+
+/* =========================================
+   DESKTOP COMPACT LAYOUT
+========================================= */
+
+@media (min-width: 769px) {
+  .gallery-section {
+    padding: 55px 24px;
+  }
+
+  .gallery-heading {
+    margin: 0 auto 18px;
+  }
+
+  .gallery-eyebrow {
+    margin-bottom: 5px;
+  }
+
+  .gallery-heading h2 {
+    margin-bottom: 5px;
+    font-size: 30px;
+  }
+
+  .gallery-heading p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .gallery-cases {
+    max-width: 450px;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .gallery-case-button {
+    padding: 5px;
+  }
+
+  .gallery-case-thumbnail {
+    margin-bottom: 5px;
+  }
+
+  .gallery-case-title {
+    font-size: 11px;
+  }
+
+  .gallery-featured {
+    max-width: 680px;
+    padding: 14px;
+  }
+
+  .gallery-featured-heading {
+    margin-bottom: 10px;
+    padding-bottom: 9px;
+  }
+
+  .gallery-featured-heading > span {
+    flex-basis: 30px;
+    width: 30px;
+    height: 30px;
+  }
+
+  .gallery-featured-heading h3 {
+    font-size: 16px;
+  }
+
+  .gallery-slider-wrapper {
+    max-width: 600px;
+    padding: 6px;
+  }
+
+  .gallery-disclaimer {
+    margin-top: 10px;
+    padding: 8px 12px;
+  }
+
+
+
+/* Compact case cards - Desktop only */
+
+.gallery-cases {
+  max-width: 370px;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.gallery-case-button {
+  padding: 4px;
+  border-radius: 9px;
+}
+
+.gallery-case-thumbnail {
+  aspect-ratio: 5 / 3;
+  margin-bottom: 3px;
+  border-radius: 6px;
+}
+
+.gallery-case-title {
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.gallery-selected-badge {
+  top: 7px;
+  right: 7px;
+  width: 18px;
+  height: 18px;
+  font-size: 10px;
+}
+
+
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .gallery-section {
+    padding: 85px 20px;
+  }
+
+  .gallery-heading {
+    margin-bottom: 38px;
+  }
+
+  .gallery-cases {
+    gap: 14px;
+    max-width: 620px;
+    margin-bottom: 32px;
+  }
+
+  .gallery-case-button {
+    padding: 8px;
+  }
+
+  .gallery-case-title {
+    font-size: 13px;
+  }
+
+  .gallery-featured {
+    max-width: 100%;
+    padding: 22px;
+  }
+
+  .gallery-slider-wrapper {
+    max-width: 100%;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .gallery-section {
+    padding: 65px 14px;
+  }
+
+  .gallery-heading {
+    margin-bottom: 30px;
+  }
+
+  .gallery-eyebrow {
+    margin-bottom: 10px;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+  }
+
+  .gallery-heading h2 {
+    margin-bottom: 12px;
+    font-size: 27px;
+    line-height: 1.8;
+  }
+
+  .gallery-heading p {
+    font-size: 13px;
+    line-height: 2;
+  }
+
+  .gallery-cases {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9px;
+    margin-bottom: 25px;
+  }
+
+  .gallery-case-button {
+    padding: 6px;
+    border-radius: 10px;
+  }
+
+  .gallery-case-thumbnail {
+    aspect-ratio: 1 / 1;
+    margin-bottom: 7px;
+    border-radius: 7px;
+  }
+
+  .gallery-case-title {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .gallery-selected-badge {
+    top: 11px;
+    right: 11px;
+    width: 21px;
+    height: 21px;
+    font-size: 11px;
+  }
+
+  .gallery-featured {
+    max-width: 100%;
+    padding: 14px;
+    border-radius: 15px;
+  }
+
+  .gallery-featured-heading {
+    gap: 10px;
+    margin-bottom: 16px;
+    padding-bottom: 13px;
+  }
+
+  .gallery-featured-heading > span {
+    flex-basis: 35px;
+    width: 35px;
+    height: 35px;
+    font-size: 11px;
+  }
+
+  .gallery-featured-heading h3 {
+    font-size: 16px;
+  }
+
+  .gallery-slider-wrapper {
+    max-width: 100%;
+    padding: 5px;
+    border-radius: 11px;
+  }
+
+  .gallery-disclaimer {
+    margin-top: 15px;
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .gallery-section {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .gallery-cases {
+    gap: 7px;
+  }
+
+  .gallery-case-button {
+    padding: 5px;
+  }
+
+  .gallery-case-title {
+    font-size: 10px;
+  }
+
+  .gallery-featured {
+    padding: 11px;
+  }
+
+  .gallery-heading h2 {
+    font-size: 24px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-slider-wrapper,
+  .gallery-case-button,
+  .gallery-case-thumbnail,
+  .gallery-case-title,
+  .gallery-selected-badge {
+    animation: none;
+    transition: none;
+  }
+}

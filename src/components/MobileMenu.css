@@ -1,0 +1,215 @@
+
+/* =========================================
+   MOBILE NAVIGATION
+========================================= */
+
+.mobile-navigation {
+  box-sizing: border-box;
+  width: 100%;
+  max-height: 0;
+
+  overflow: hidden;
+  visibility: hidden;
+  opacity: 0;
+
+  background: #ffffff;
+  border-top: 1px solid transparent;
+
+  transition:
+    max-height 0.4s ease,
+    opacity 0.3s ease,
+    border-color 0.3s ease,
+    visibility 0.3s ease;
+}
+
+/* OPEN MENU */
+
+.mobile-navigation.open {
+  max-height: 520px;
+
+  visibility: visible;
+  opacity: 1;
+
+  border-top-color: #edf0f4;
+}
+
+/* =========================================
+   MOBILE NAVIGATION LIST
+========================================= */
+
+.mobile-nav-list {
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  max-width: 600px;
+
+  gap: 0;
+
+  padding: 10px 20px 22px;
+  margin: 0 auto;
+
+  list-style: none;
+
+  transform: translateY(-12px);
+  opacity: 0;
+
+  transition:
+    transform 0.35s ease,
+    opacity 0.3s ease;
+}
+
+/* OPEN MENU CONTENT */
+
+.mobile-navigation.open .mobile-nav-list {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* =========================================
+   NAVIGATION LINKS
+========================================= */
+
+.mobile-nav-list li {
+  width: 100%;
+  min-width: 0;
+
+  margin: 0;
+  padding: 0;
+
+  background: transparent;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.mobile-nav-list li:last-child {
+  border-bottom: none;
+}
+
+.mobile-nav-list li a {
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  min-height: 52px;
+
+  padding: 12px 8px;
+
+  color: #17365d;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.8;
+
+  text-decoration: none;
+
+  overflow-wrap: break-word;
+
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+/* LINK HOVER */
+
+.mobile-nav-list li a:hover {
+  color: #a98b5e;
+  background: #faf9f6;
+}
+
+/* =========================================
+   CONSULTATION BUTTON
+========================================= */
+
+.mobile-nav-list .mobile-nav-action {
+  padding-top: 16px;
+  border-bottom: none;
+}
+
+.mobile-nav-list .mobile-consultation-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+
+  width: 100%;
+  min-height: 48px;
+
+  padding: 11px 18px;
+
+  border: 1px solid #c5a879;
+  border-radius: 7px;
+
+  background: #c5a879;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  text-align: center;
+
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.mobile-nav-list .mobile-consultation-button:hover {
+  background: #ad8d5d;
+  border-color: #ad8d5d;
+  color: #ffffff;
+}
+
+.mobile-consultation-button span {
+  font-size: 17px;
+  line-height: 1;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.mobile-nav-list a:focus-visible {
+  outline: 3px solid #c5a879;
+  outline-offset: -3px;
+  border-radius: 5px;
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .mobile-nav-list {
+    padding: 8px 16px 18px;
+  }
+
+  .mobile-nav-list li a {
+    min-height: 48px;
+    font-size: 14px;
+  }
+
+  .mobile-nav-list .mobile-consultation-button {
+    min-height: 46px;
+    font-size: 13px;
+  }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .mobile-navigation,
+  .mobile-nav-list,
+  .mobile-nav-list li a {
+    transition: none;
+  }
+
+}

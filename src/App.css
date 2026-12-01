@@ -1,0 +1,100 @@
+
+:root {
+  --primary-color: #17365d;
+  --accent-color: #b89a65;
+  --background-color: #faf9f6;
+  --surface-color: #ffffff;
+  --border-color: #e9e6df;
+  --text-color: #343a40;
+  --muted-color: #858585;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+}
+
+main > h1 {
+  color: var(--primary-color);
+  text-align: center;
+  padding: 48px 20px;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+/* =========================================
+   SERVICES SECTION
+========================================= */
+
+.services-section {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: var(--background-color);
+}
+
+.services-title {
+  color: var(--primary-color);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.services-description {
+  color: var(--text-color);
+  font-size: 15px;
+  line-height: 2;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SMOOTH NAVIGATION
+========================================= */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 100px;
+  }
+
+  main > h1 {
+    font-size: 22px;
+    padding: 30px 15px;
+  }
+
+  .services-section {
+    padding: 40px 15px;
+  }
+
+  .services-title {
+    font-size: 21px;
+  }
+
+  .services-description {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

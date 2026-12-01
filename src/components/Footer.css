@@ -1,0 +1,636 @@
+
+/* =========================================
+   LUXURY MINIMAL FOOTER
+   Dr. Abolfazl Mohammad Salehi
+   MR Studio
+========================================= */
+
+.site-footer {
+  --footer-bg: #101f32;
+  --footer-bg-deep: #0b1726;
+  --footer-gold: #c4a779;
+  --footer-gold-light: #dfc69e;
+  --footer-white: #f7f5f0;
+  --footer-text: #d4d5d7;
+  --footer-muted: #929ba6;
+  --footer-border: rgba(255, 255, 255, 0.1);
+
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--footer-white);
+  background: var(--footer-bg);
+  font-family: inherit;
+}
+
+/* Background atmosphere */
+
+.site-footer::before,
+.site-footer::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.site-footer::before {
+  top: -300px;
+  right: -230px;
+  width: 620px;
+  height: 620px;
+  background: radial-gradient(
+    circle,
+    rgba(196, 167, 121, 0.075),
+    transparent 70%
+  );
+}
+
+.site-footer::after {
+  bottom: 40px;
+  left: -280px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(
+    circle,
+    rgba(74, 105, 139, 0.1),
+    transparent 70%
+  );
+}
+
+/* =========================================
+   MAIN
+========================================= */
+
+.site-footer__main {
+  position: relative;
+  padding: 48px 24px 0;
+  border-top: 1px solid rgba(196, 167, 121, 0.28);
+}
+
+.site-footer__main::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  right: 50%;
+  width: min(180px, 35%);
+  height: 1px;
+  transform: translateX(50%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--footer-gold-light),
+    transparent
+  );
+}
+
+.site-footer__container,
+.site-footer__bottom-container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   EDITORIAL LAYOUT
+========================================= */
+
+.site-footer__editorial {
+  display: grid;
+  grid-template-columns: 1.1fr 0.65fr 1.25fr;
+  gap: 48px;
+  align-items: start;
+  direction: inherit;
+}
+
+/* =========================================
+   DOCTOR IDENTITY
+========================================= */
+
+.site-footer__identity {
+  padding-left: 8px;
+}
+
+.site-footer__identity-label {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--footer-gold);
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  line-height: 1.8;
+  direction: ltr;
+  text-align: right;
+}
+
+.site-footer__doctor-name {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  color: var(--footer-white);
+  font-size: clamp(29px, 2.8vw, 36px);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -1px;
+}
+
+.site-footer__doctor-name span {
+  color: var(--footer-gold-light);
+}
+
+.site-footer__specialty {
+  margin: 9px 0 0;
+  color: #e0ddd7;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.site-footer__identity-divider {
+  display: block;
+  width: 45px;
+  height: 1px;
+  margin: 16px 0 11px;
+  background: var(--footer-gold);
+  opacity: 0.85;
+}
+
+.site-footer__statement {
+  max-width: 300px;
+  margin: 0;
+  color: var(--footer-muted);
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.9;
+}
+
+/* =========================================
+   SECTION TITLES
+========================================= */
+
+.site-footer__section-title {
+  position: relative;
+  margin: 0 0 15px;
+  padding-bottom: 11px;
+  color: var(--footer-white);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.8;
+  letter-spacing: -0.2px;
+}
+
+.site-footer__section-title::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 38px;
+  height: 1px;
+  background: var(--footer-gold);
+  transition: width 0.3s ease;
+}
+
+.site-footer__navigation:hover .site-footer__section-title::after,
+.site-footer__locations:hover .site-footer__section-title::after {
+  width: 55px;
+}
+
+/* =========================================
+   QUICK LINKS
+========================================= */
+
+.site-footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer__links a {
+  position: relative;
+  display: inline-block;
+  width: fit-content;
+  color: var(--footer-text);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.7;
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.site-footer__links a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -4px;
+  width: 0;
+  height: 1px;
+  background: var(--footer-gold);
+  transition: width 0.3s ease;
+}
+
+.site-footer__links a:hover {
+  color: var(--footer-gold-light);
+  transform: translateX(-4px);
+}
+
+.site-footer__links a:hover::after {
+  width: 100%;
+}
+
+/* =========================================
+   CLINIC LOCATIONS
+========================================= */
+
+.site-footer__clinic-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-footer__clinic {
+  padding: 0 0 14px;
+}
+
+.site-footer__clinic + .site-footer__clinic {
+  padding-top: 12px;
+  border-top: 1px solid var(--footer-border);
+}
+
+.site-footer__clinic-city {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 6px;
+  color: var(--footer-gold-light);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.site-footer__clinic-city::before {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--footer-gold);
+  box-shadow: 0 0 10px rgba(196, 167, 121, 0.35);
+}
+
+.site-footer__clinic-address {
+  max-width: 390px;
+  margin: 0 0 7px;
+  color: var(--footer-muted);
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.85;
+}
+
+.site-footer__clinic-phone {
+  display: inline-block;
+  color: var(--footer-text);
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.site-footer__clinic-phone:hover {
+  color: var(--footer-gold-light);
+}
+
+.site-footer__clinic-map {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin-top: 5px;
+  color: var(--footer-gold);
+  font-size: 11px;
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    gap 0.25s ease;
+}
+
+.site-footer__clinic-map span {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+.site-footer__clinic-map:hover {
+  color: var(--footer-gold-light);
+  gap: 12px;
+}
+
+/* =========================================
+   CLOSING STATEMENT
+========================================= */
+
+.site-footer__closing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 100px;
+  margin-top: 24px;
+  padding: 18px 20px;
+
+  border-top: 1px solid var(--footer-border);
+  text-align: center;
+}
+
+
+.site-footer__closing p {
+  margin: 0;
+  color: var(--footer-gold-light);
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 2;
+  letter-spacing: 0.1px;
+}
+
+/* =========================================
+   BOTTOM BAR
+========================================= */
+
+.site-footer__bottom {
+  position: relative;
+  background: var(--footer-bg-deep);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.site-footer__bottom-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 64px;
+  padding: 14px 24px;
+}
+
+.site-footer__copyright {
+  margin: 0;
+  color: #818b98;
+  font-size: 10px;
+  line-height: 2;
+}
+
+.site-footer__studio {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  direction: ltr;
+}
+
+.site-footer__studio span {
+  color: #788391;
+  font-family: Arial, sans-serif;
+  font-size: 7px;
+  font-weight: 500;
+  letter-spacing: 1.4px;
+}
+
+.site-footer__studio strong {
+  color: var(--footer-gold-light);
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* Developer signature - if present in JSX */
+
+.site-footer__developer {
+  color: var(--footer-muted);
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.site-footer a:focus-visible {
+  outline: 2px solid var(--footer-gold-light);
+  outline-offset: 5px;
+  border-radius: 3px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .site-footer__main {
+    padding-top: 55px;
+  }
+
+  .site-footer__editorial {
+    grid-template-columns: 1fr 0.8fr;
+    column-gap: 42px;
+    row-gap: 48px;
+  }
+
+  .site-footer__identity {
+    grid-column: 1 / -1;
+    max-width: 560px;
+  }
+
+  .site-footer__statement {
+    max-width: 400px;
+  }
+
+  .site-footer__closing {
+    margin-top: 25px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .site-footer__main {
+    padding: 55px 22px 0;
+  }
+
+  .site-footer__editorial {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .site-footer__identity {
+    grid-column: auto;
+    padding-left: 0;
+  }
+
+  .site-footer__identity-label {
+    margin-bottom: 17px;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .site-footer__doctor-name {
+    font-size: clamp(30px, 8vw, 37px);
+    line-height: 1.7;
+  }
+
+  .site-footer__specialty {
+    margin-top: 10px;
+    font-size: 12px;
+    line-height: 2;
+  }
+
+  .site-footer__identity-divider {
+    margin: 22px 0 16px;
+  }
+
+  .site-footer__statement {
+    font-size: 11px;
+    line-height: 2.2;
+  }
+
+  .site-footer__section-title {
+    margin-bottom: 22px;
+    font-size: 15px;
+  }
+
+  .site-footer__links {
+    gap: 14px;
+  }
+
+  .site-footer__links a {
+    font-size: 12px;
+  }
+
+  .site-footer__clinic {
+    padding-bottom: 21px;
+  }
+
+  .site-footer__clinic + .site-footer__clinic {
+    padding-top: 20px;
+  }
+
+  .site-footer__clinic-city {
+    margin-bottom: 8px;
+  }
+
+  .site-footer__clinic-address {
+    font-size: 11px;
+    line-height: 2.2;
+  }
+
+  .site-footer__closing {
+    min-height: 100px;
+    margin-top: 25px;
+  }
+
+  .site-footer__closing p {
+    font-size: 13px;
+  }
+
+  .site-footer__bottom-container {
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+    min-height: 94px;
+    padding: 18px 16px;
+    text-align: center;
+  }
+
+  .site-footer__copyright {
+    font-size: 9px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .site-footer__main {
+    padding-right: 17px;
+    padding-left: 17px;
+  }
+
+  .site-footer__doctor-name {
+    font-size: 28px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .site-footer *,
+  .site-footer *::before,
+  .site-footer *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+/* =========================================
+   LANGUAGE DIRECTION
+========================================= */
+
+.site-footer__identity {
+  padding-inline-start: 8px;
+}
+
+.site-footer__identity-label {
+  text-align: start;
+}
+
+.site-footer__section-title::after {
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+}
+
+.site-footer__links a::after {
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+}
+
+/* English layout */
+
+.site-footer:dir(ltr) .site-footer__identity {
+  padding-left: 0;
+  padding-right: 8px;
+}
+
+.site-footer:dir(ltr) .site-footer__links a:hover {
+  transform: translateX(4px);
+}
+
+.site-footer:dir(ltr) .site-footer__clinic-phone {
+  direction: ltr;
+}
+
+.site-footer:dir(ltr) .site-footer__clinic-address {
+  text-align: left;
+}
+
+.site-footer:dir(ltr) .site-footer__clinic-city {
+  flex-direction: row;
+}
+
+.site-footer:dir(ltr) .site-footer__bottom-container {
+  direction: ltr;
+}
+
+.site-footer:dir(ltr) .site-footer__copyright,
+.site-footer:dir(ltr) .site-footer__developer {
+  text-align: left;
+}
