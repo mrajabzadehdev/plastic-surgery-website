@@ -11,6 +11,9 @@ function Services() {
 
   const isPersian = language === "fa";
 
+  // مسیر پایه تصاویر متناسب با محیط اجرا
+  const baseUrl = import.meta.env.BASE_URL;
+
   const services = [
     {
       id: 1,
@@ -21,7 +24,7 @@ function Services() {
         "اصلاح ساختار و ظاهر بینی با توجه به تناسب اجزای صورت و ویژگی‌های آناتومیک هر فرد",
       descriptionEn:
         "Refinement of the nose's structure and appearance, taking into account facial harmony and each individual's anatomical features.",
-      image: "/images/services/temporary/rino.jfif",
+      image: `${baseUrl}images/services/temporary/rino.jfif`,
       imagePosition: "top",
     },
 
@@ -34,7 +37,7 @@ function Services() {
         "اصلاح ناهنجاری‌های استخوانی فک بالا و پایین و چانه با هدف بهبود تناسب صورت و عملکرد فک",
       descriptionEn:
         "Correction of skeletal abnormalities of the upper and lower jaws and chin to improve facial harmony and jaw function.",
-      image: "/images/services/temporary/fak.jfif",
+      image: `${baseUrl}images/services/temporary/fak.jfif`,
       imagePosition: "top",
     },
 
@@ -47,7 +50,7 @@ function Services() {
         "جراحی اصلاح پلک‌ها با هدف بهبود ظاهر پلک و رفع تغییرات ناشی از افزایش سن یا ویژگی‌های فردی",
       descriptionEn:
         "Surgical correction of the eyelids to improve their appearance and address changes associated with aging or individual anatomical features.",
-      image: "/images/services/temporary/3.jfif",
+      image: `${baseUrl}images/services/temporary/3.jfif`,
       imagePosition: "top",
     },
 
@@ -60,7 +63,7 @@ function Services() {
         "تشخیص و درمان شکستگی‌های استخوانی صورت و بازسازی ساختار آسیب‌دیده با توجه به نوع و شدت آسیب",
       descriptionEn:
         "Diagnosis and treatment of facial bone fractures, with reconstruction of affected structures based on the nature and severity of the injury.",
-      image: "/images/services/temporary/s.jfif",
+      image: `${baseUrl}images/services/temporary/s.jfif`,
       imagePosition: "top",
     },
 
@@ -73,7 +76,7 @@ function Services() {
         "جراحی کاشت ایمپلنت و اقدامات تکمیلی مانند پیوند استخوان، بازسازی استخوان با غشا و پودر استخوان و سینوس لیفت",
       descriptionEn:
         "Dental implant placement and related procedures, including bone grafting, guided bone regeneration (GBR) using bone graft materials and membranes, and sinus floor elevation.",
-      image: "/images/services/temporary/5.jfif",
+      image: `${baseUrl}images/services/temporary/5.jfif`,
       imagePosition: "top",
     },
 
@@ -86,7 +89,7 @@ function Services() {
         "بررسی و جراحی دندان‌هایی که به دلایل مختلف در موقعیت طبیعی خود رویش پیدا نکرده‌اند",
       descriptionEn:
         "Evaluation and surgical treatment of teeth that have failed to erupt into their normal position for various reasons.",
-      image: "/images/services/temporary/4.jfif",
+      image: `${baseUrl}images/services/temporary/4.jfif`,
       imagePosition: "top",
     },
 
@@ -99,7 +102,7 @@ function Services() {
         "بررسی و درمان جراحی ضایعات پاتولوژیک دهان و فک، بر اساس تشخیص و ماهیت ضایعه",
       descriptionEn:
         "Evaluation and surgical management of pathological lesions of the oral cavity and jaws, based on the diagnosis and nature of each lesion.",
-      image: "/images/services/temporary/6.jfif",
+      image: `${baseUrl}images/services/temporary/6.jfif`,
       imagePosition: "top",
     },
   ];

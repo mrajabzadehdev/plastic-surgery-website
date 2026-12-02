@@ -19,24 +19,27 @@ function Gallery() {
 
   const isPersian = language === "fa";
 
+  // مسیر پایه تصاویر متناسب با محیط اجرا
+  const baseUrl = import.meta.env.BASE_URL;
+
   const surgicalCases = [
     {
       id: 1,
-      thumbnail: "/images/gallery/rhinoplasty-thumb.jpg",
-      beforeImage: "/images/gallery/rhinoplasty-before.jpg",
-      afterImage: "/images/gallery/rhinoplasty-after.jpg",
+      thumbnail: `${baseUrl}images/gallery/rhinoplasty-thumb.jpg`,
+      beforeImage: `${baseUrl}images/gallery/rhinoplasty-before.jpg`,
+      afterImage: `${baseUrl}images/gallery/rhinoplasty-after.jpg`,
     },
     {
       id: 2,
-      thumbnail: "/images/gallery/jaw-thumb.jpg",
-      beforeImage: "/images/gallery/jaw-before.jpg",
-      afterImage: "/images/gallery/jaw-after.jpg",
+      thumbnail: `${baseUrl}images/gallery/jaw-thumb.jpg`,
+      beforeImage: `${baseUrl}images/gallery/jaw-before.jpg`,
+      afterImage: `${baseUrl}images/gallery/jaw-after.jpg`,
     },
     {
       id: 3,
-      thumbnail: "/images/gallery/eyelid-thumb.jpg",
-      beforeImage: "/images/gallery/eyelid-before.jpg",
-      afterImage: "/images/gallery/eyelid-after.jpg",
+      thumbnail: `${baseUrl}images/gallery/eyelid-thumb.jpg`,
+      beforeImage: `${baseUrl}images/gallery/eyelid-before.jpg`,
+      afterImage: `${baseUrl}images/gallery/eyelid-after.jpg`,
     },
   ];
 

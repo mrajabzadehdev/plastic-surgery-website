@@ -1,4 +1,3 @@
-
 import "./About.css";
 
 import { useLanguage } from "../context/LanguageContext";
@@ -37,15 +36,11 @@ function About() {
       aria-labelledby="about-title"
     >
       <div className="about-container">
-
         {/* Doctor Introduction */}
 
         <div className="about-content">
-
           <div className="about-heading">
-            <span className="about-eyebrow">
-              {t.eyebrow}
-            </span>
+            <span className="about-eyebrow">{t.eyebrow}</span>
 
             <span className="about-index" aria-hidden="true">
               {t.index}
@@ -59,55 +54,39 @@ function About() {
 
           <span className="about-divider"></span>
 
-          <h3>
-            {t.name}
-          </h3>
+          <h3>{t.name}</h3>
 
-          <p className="about-description">
-            {t.specialty}
-          </p>
+          <p className="about-description">{t.specialty}</p>
 
-          <p className="about-text">
-            {t.description}
-          </p>
+          <p className="about-text">{t.description}</p>
 
           {/* Professional Information */}
 
           <div className="about-details">
-
             {details.map((detail) => (
               <div className="about-detail" key={detail.number}>
-
-                <span className="about-detail-number">
-                  {detail.number}
-                </span>
+                <span className="about-detail-number">{detail.number}</span>
 
                 <div>
                   <h4>{detail.title}</h4>
                   <p>{detail.description}</p>
                 </div>
-
               </div>
             ))}
-
           </div>
 
           <a href="#services" className="about-button">
             {t.button}
-            <span aria-hidden="true">
-              {isPersian ? "←" : "→"}
-            </span>
+            <span aria-hidden="true">{isPersian ? "←" : "→"}</span>
           </a>
-
         </div>
 
         {/* Doctor Portrait */}
 
         <div className="about-visual">
-
           <div className="about-image-frame">
             <img
-              src="/images/services/final/Dr2.jpg"
+              src={`${import.meta.env.BASE_URL}images/services/final/Dr2.jpg`}
               alt={t.imageAlt}
               loading="lazy"
             />
@@ -117,13 +96,8 @@ function About() {
             <span>{t.imageCaption}</span>
           </div>
 
-          <span
-            className="about-image-decoration"
-            aria-hidden="true"
-          />
-
+          <span className="about-image-decoration" aria-hidden="true" />
         </div>
-
       </div>
     </section>
   );

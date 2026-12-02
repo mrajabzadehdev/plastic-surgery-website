@@ -1,4 +1,3 @@
-
 import "./Hero.css";
 
 import { useLanguage } from "../context/LanguageContext";
@@ -23,15 +22,12 @@ function Hero() {
 
     // دریافت ارتفاع واقعی هدر
     const headerHeight =
-      document
-        .querySelector(".site-header")
-        ?.getBoundingClientRect().height || 0;
+      document.querySelector(".site-header")?.getBoundingClientRect().height ||
+      0;
 
     // محاسبه موقعیت مقصد
     const targetPosition =
-      targetElement.getBoundingClientRect().top +
-      window.scrollY -
-      headerHeight;
+      targetElement.getBoundingClientRect().top + window.scrollY - headerHeight;
 
     // تنظیم فاصله متناسب با اندازه صفحه
     const isDesktop = window.innerWidth >= 1100;
@@ -53,16 +49,12 @@ function Hero() {
   };
 
   return (
-    <section
-      id="home"
-      className="hero"
-      aria-labelledby="hero-title"
-    >
+    <section id="home" className="hero" aria-labelledby="hero-title">
       {/* DOCTOR IMAGE */}
 
       <div className="hero-image">
         <img
-          src="/images/services/final/Dr.jpg"
+          src={`${import.meta.env.BASE_URL}images/services/final/Dr.jpg`}
           alt={t.imageAlt}
         />
       </div>
@@ -71,21 +63,13 @@ function Hero() {
 
       <div className="hero-info">
         <div className="hero-content">
-          <span className="hero-eyebrow">
-            {t.eyebrow}
-          </span>
+          <span className="hero-eyebrow">{t.eyebrow}</span>
 
-          <h1 id="hero-title">
-            {t.name}
-          </h1>
+          <h1 id="hero-title">{t.name}</h1>
 
-          <p className="hero-specialty">
-            {t.specialty}
-          </p>
+          <p className="hero-specialty">{t.specialty}</p>
 
-          <p className="hero-description">
-            {t.description}
-          </p>
+          <p className="hero-description">{t.description}</p>
         </div>
 
         {/* CALL TO ACTION BUTTONS */}
