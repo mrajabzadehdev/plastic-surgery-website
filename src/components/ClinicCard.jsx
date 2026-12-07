@@ -28,7 +28,7 @@ function ClinicCard({ clinic, language, labels }) {
 
         <div className="clinic-card__heading">
           <span className="clinic-card__eyebrow">
-            CLINIC LOCATION
+            {labels.clinicLocation}
           </span>
 
           <h3 className="clinic-card__title">

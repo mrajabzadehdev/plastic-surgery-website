@@ -1,4 +1,3 @@
-
 const translations = {
   fa: {
     navigation: {
@@ -123,6 +122,7 @@ const translations = {
     },
 
     contact: {
+      clinicLocation: "موقعیت مطب",
       eyebrow: "مطب‌ها و راه‌های ارتباطی",
       title: "راه‌های ارتباط با مطب",
       description:
@@ -281,6 +281,7 @@ const translations = {
     },
 
     contact: {
+      clinicLocation: "CLINIC LOCATION",
       eyebrow: "CONTACT & LOCATIONS",
       title: "Contact the Clinics",
       description:
@@ -292,8 +293,7 @@ const translations = {
       mapEmbed: "View Map on This Website",
       mapAria: "Get directions to",
       mapEmbedTitle: "Location map for",
-      note:
-        "Your trust and support throughout your care and treatment journey are truly valued.",
+      note: "Your trust and support throughout your care and treatment journey are truly valued.",
 
       clinics: {
         qazvin: {
