@@ -62,7 +62,7 @@
 
   color: #17365d;
 
-  font-size: clamp(20px, 3.5vw, 18px);
+  font-size: clamp(14px, 1.25vw, 18px);
   font-weight: 750;
   line-height: 1.5;
   letter-spacing: -0.25px;
@@ -77,7 +77,7 @@
 
   color: #a98b5e;
 
-  font-size: clamp(12, 2vw, 10px);
+  font-size: clamp(10px, 0.85vw, 12px);
   font-weight: 600;
   line-height: 1.5;
   letter-spacing: 1.15px;
@@ -220,6 +220,71 @@
 }
 
 /* =========================================
+   MOBILE HEADER ACTIONS
+========================================= */
+
+.header-actions,
+.mobile-header-actions {
+  align-items: center;
+  gap: 12px;
+}
+
+.header-actions {
+  display: none;
+}
+
+.mobile-header-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 8px;
+}
+
+/* =========================================
+   LANGUAGE SWITCH
+========================================= */
+
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 0 0 auto;
+
+  min-width: 42px;
+  height: 40px;
+  padding: 0 10px;
+
+  border: 1px solid #e5dfd3;
+  border-radius: 7px;
+
+  background: #ffffff;
+  color: #a98b5e;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.8px;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.language-switch:hover {
+  background: #f8f5ef;
+  border-color: #c5a879;
+  color: #17365d;
+}
+
+.language-switch:focus-visible {
+  outline: 2px solid #c5a879;
+  outline-offset: 3px;
+}
+
+/* =========================================
    MOBILE MENU BUTTON
 ========================================= */
 
@@ -309,24 +374,36 @@
 }
 
 /* =========================================
-   TABLET AND DESKTOP
+   MOBILE HEADER - 381px TO 600px
 ========================================= */
 
-@media (min-width: 1100px) {
+@media (min-width: 381px) and (max-width: 600px) {
+
   .header-container {
-    min-height: 92px;
+    min-height: 78px;
+    padding: 12px 14px;
+    gap: 8px;
   }
 
-  .main-navigation {
-    display: block;
+  .brand {
+    flex: 1 1 0;
+    min-width: 0;
+    gap: 4px;
   }
 
-  .header-actions {
-    display: flex;
+  .brand-name {
+    font-size: 12px;
+    letter-spacing: -0.3px;
   }
 
-  .mobile-menu-button {
-    display: none;
+  .brand-description {
+    font-size: 8px;
+    letter-spacing: 0.45px;
+  }
+
+  .mobile-header-actions {
+    flex: 0 0 auto;
+    gap: 8px;
   }
 }
 
@@ -335,6 +412,7 @@
 ========================================= */
 
 @media (max-width: 380px) {
+
   .header-container {
     min-height: 74px;
     padding: 12px 14px;
@@ -355,6 +433,15 @@
     letter-spacing: 0.7px;
   }
 
+  .mobile-header-actions {
+    gap: 7px;
+  }
+
+  .language-switch {
+    min-width: 38px;
+    padding: 0 8px;
+  }
+
   .mobile-menu-button {
     min-width: 68px;
     min-height: 40px;
@@ -364,73 +451,28 @@
 }
 
 /* =========================================
-   LANGUAGE SWITCH
-========================================= */
-
-.header-actions,
-.mobile-header-actions {
-  align-items: center;
-  gap: 12px;
-}
-
-.header-actions {
-  display: none;
-}
-
-.mobile-header-actions {
-  display: flex;
-  flex: 0 0 auto;
-}
-
-.language-switch {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-
-  min-width: 42px;
-  height: 40px;
-  padding: 0 10px;
-
-  border: 1px solid #e5dfd3;
-  border-radius: 7px;
-
-  background: #ffffff;
-  color: #a98b5e;
-
-  font-family: inherit;
-  font-size: 12px;
-  font-weight: 750;
-  letter-spacing: 0.8px;
-
-  cursor: pointer;
-
-  transition:
-    background-color 0.25s ease,
-    border-color 0.25s ease,
-    color 0.25s ease;
-}
-
-.language-switch:hover {
-  background: #f8f5ef;
-  border-color: #c5a879;
-  color: #17365d;
-}
-
-.language-switch:focus-visible {
-  outline: 2px solid #c5a879;
-  outline-offset: 3px;
-}
-
-/* =========================================
-   DESKTOP HEADER ACTIONS
+   TABLET AND DESKTOP
 ========================================= */
 
 @media (min-width: 1100px) {
+
+  .header-container {
+    min-height: 92px;
+  }
+
+  .main-navigation {
+    display: block;
+  }
+
   .header-actions {
     display: flex;
   }
 
   .mobile-header-actions {
+    display: none;
+  }
+
+  .mobile-menu-button {
     display: none;
   }
 }
@@ -440,6 +482,7 @@
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
   .brand-name,
   .nav-list a,
   .nav-list a::after,
