@@ -1,3 +1,4 @@
+
 const translations = {
   fa: {
     navigation: {
@@ -12,6 +13,8 @@ const translations = {
       closeMenu: "بستن منو",
       mainMenu: "منوی اصلی",
       homePage: "صفحه اصلی",
+      brandName: "دکتر ابوالفضل محمد صالحی",
+      brandDescription: "متخصص جراحی دهان، فک و صورت",
     },
 
     hero: {
@@ -45,8 +48,9 @@ const translations = {
       detailDescription3: "ارزیابی دقیق و انتخاب روش متناسب با شرایط بیمار",
       button: "مشاهده خدمات تخصصی",
       imageAlt: "پرتره دکتر ابوالفضل محمد صالحی، متخصص جراحی دهان، فک و صورت",
-      imageCaption: "ORAL & MAXILLOFACIAL SURGERY",
+      imageCaption: "متخصص جراحی دهان، فک و صورت",
     },
+
     gallery: {
       eyebrow: "نتایج جراحی",
       heading: "نمونه جراحی‌ها",
@@ -75,6 +79,7 @@ const translations = {
       disclaimer:
         "تصاویر نمایشی صرفاً برای آزمایش عملکرد اسلایدر هستند. تصاویر واقعی و تأییدشده با رعایت حریم خصوصی و رضایت بیماران جایگزین خواهند شد.",
     },
+
     services: {
       heading: "خدمات تخصصی جراحی فک و صورت",
       description:
@@ -83,72 +88,71 @@ const translations = {
       showAll: "نمایش همه خدمات",
     },
 
-footer: {
-  doctorName: ["دکتر ابوالفضل", "محمد صالحی"],
-  identityLabel: "DR. ABOLFAZL MOHAMMAD SALEHI",
-  specialty: "متخصص جراحی دهان، فک و صورت",
-  statement: "دانش تخصصی، دقت در درمان و تعهد به سلامت و رضایت بیماران.",
-  quickAccess: "دسترسی سریع",
-  locationsTitle: "نشانی مطب‌ها",
-  closing: "اعتماد شما، ارزشمندترین سرمایه ماست.",
-  copyright: "تمامی حقوق مادی و معنوی محفوظ است.",
-  designedBy: "DESIGNED & DEVELOPED BY",
-  developer: "طراحی و توسعه: مهدی رجب‌زاده",
-  mapLink: "مشاهده موقعیت روی نقشه",
-  navigationLabel: "دسترسی سریع",
-  links: [
-    { label: "صفحه اصلی", href: "#home" },
-    { label: "درباره پزشک", href: "#about" },
-    { label: "خدمات تخصصی", href: "#services" },
-    { label: "نمونه جراحی‌ها", href: "#gallery" },
-    { label: "ارتباط با مطب", href: "#contact" },
-  ],
-  clinics: {
-    qazvin: {
-      city: "قزوین",
-      address:
-        "خیابان عدل، بین میدان عدل و میدان میرعماد، نرسیده به پاساژ ایرانیان، مجتمع اهورا (بیمه رازی)، طبقه چهارم",
+    footer: {
+      doctorName: ["دکتر ابوالفضل", "محمد صالحی"],
+      identityLabel: "DR. ABOLFAZL MOHAMMAD SALEHI",
+      specialty: "متخصص جراحی دهان، فک و صورت",
+      statement: "دانش تخصصی، دقت در درمان و تعهد به سلامت و رضایت بیماران.",
+      quickAccess: "دسترسی سریع",
+      locationsTitle: "نشانی مطب‌ها",
+      closing: "اعتماد شما، ارزشمندترین سرمایه ماست.",
+      copyright: "تمامی حقوق مادی و معنوی محفوظ است.",
+      designedBy: "DESIGNED & DEVELOPED BY",
+      developer: "طراحی و توسعه: مهدی رجب‌زاده",
+      mapLink: "مشاهده موقعیت روی نقشه",
+      navigationLabel: "دسترسی سریع",
+      links: [
+        { label: "صفحه اصلی", href: "#home" },
+        { label: "درباره پزشک", href: "#about" },
+        { label: "خدمات تخصصی", href: "#services" },
+        { label: "نمونه جراحی‌ها", href: "#gallery" },
+        { label: "ارتباط با مطب", href: "#contact" },
+      ],
+      clinics: {
+        qazvin: {
+          city: "قزوین",
+          address:
+            "خیابان عدل، بین میدان عدل و میدان میرعماد، نرسیده به پاساژ ایرانیان، مجتمع اهورا (بیمه رازی)، طبقه چهارم",
+        },
+        tehran: {
+          city: "تهران",
+          address:
+            "اشرفی اصفهانی، بعد از سه‌راه باغ فیض، کوچه بالای مسجد، خیابان شهید حسن آذری، پلاک ۴۵، طبقه چهارم، واحد ۱۳",
+        },
+      },
     },
-    tehran: {
-      city: "تهران",
-      address:
-        "اشرفی اصفهانی، بعد از سه‌راه باغ فیض، کوچه بالای مسجد، خیابان شهید حسن آذری، پلاک ۴۵، طبقه چهارم، واحد ۱۳",
-    },
-  },
-},
 
-contact: {
-  eyebrow: "مطب‌ها و راه‌های ارتباطی",
-  title: "راه‌های ارتباط با مطب",
-  description:
-    "برای دریافت اطلاعات بیشتر، هماهنگی مراجعه و مشاهده موقعیت مطب‌ها، می‌توانید از راه‌های ارتباطی زیر استفاده کنید.",
-  address: "نشانی مطب",
-  postalCode: "کد پستی",
-  phone: "شماره تماس",
-  mapLink: "مسیریابی و مشاهده موقعیت",
-  mapEmbed: "مشاهده نقشه داخل سایت",
-  mapAria: "مسیریابی به",
-  mapEmbedTitle: "نقشه موقعیت",
-  note: "همراهی شما در مسیر مراقبت و درمان، برای ما ارزشمند است.",
+    contact: {
+      eyebrow: "مطب‌ها و راه‌های ارتباطی",
+      title: "راه‌های ارتباط با مطب",
+      description:
+        "برای دریافت اطلاعات بیشتر، هماهنگی مراجعه و مشاهده موقعیت مطب‌ها، می‌توانید از راه‌های ارتباطی زیر استفاده کنید.",
+      address: "نشانی مطب",
+      postalCode: "کد پستی",
+      phone: "شماره تماس",
+      mapLink: "مسیریابی و مشاهده موقعیت",
+      mapEmbed: "مشاهده نقشه داخل سایت",
+      mapAria: "مسیریابی به",
+      mapEmbedTitle: "نقشه موقعیت",
+      note: "همراهی شما در مسیر مراقبت و درمان، برای ما ارزشمند است.",
 
-  clinics: {
-    qazvin: {
-      number: "01",
-      city: "قزوین",
-      name: "مطب دکتر ابوالفضل محمد صالحی",
-      address:
-        "قزوین، خیابان عدل، بین میدان عدل و میدان میرعماد، نرسیده به پاساژ ایرانیان، مجتمع اهورا (بیمه رازی)، طبقه چهارم",
+      clinics: {
+        qazvin: {
+          number: "01",
+          city: "قزوین",
+          name: "مطب دکتر ابوالفضل محمد صالحی",
+          address:
+            "قزوین، خیابان عدل، بین میدان عدل و میدان میرعماد، نرسیده به پاساژ ایرانیان، مجتمع اهورا (بیمه رازی)، طبقه چهارم",
+        },
+        tehran: {
+          number: "02",
+          city: "تهران",
+          name: "مطب دکتر ابوالفضل محمد صالحی",
+          address:
+            "تهران، اشرفی اصفهانی، بعد از سه‌راه باغ فیض، کوچه بالای مسجد، خیابان شهید حسن آذری، پلاک ۴۵، طبقه چهارم، واحد ۱۳",
+        },
+      },
     },
-    tehran: {
-      number: "02",
-      city: "تهران",
-      name: "مطب دکتر ابوالفضل محمد صالحی",
-      address:
-        "تهران، اشرفی اصفهانی، بعد از سه‌راه باغ فیض، کوچه بالای مسجد، خیابان شهید حسن آذری، پلاک ۴۵، طبقه چهارم، واحد ۱۳",
-    },
-  },
-},
-
   },
 
   en: {
@@ -164,6 +168,8 @@ contact: {
       closeMenu: "Close menu",
       mainMenu: "Main navigation",
       homePage: "Home page",
+      brandName: "Dr. Abolfazl Mohammad Salehi",
+      brandDescription: "ORAL & MAXILLOFACIAL SURGERY",
     },
 
     hero: {
@@ -201,6 +207,7 @@ contact: {
         "Portrait of Dr. Abolfazl Mohammad Salehi, Oral and Maxillofacial Surgeon",
       imageCaption: "ORAL & MAXILLOFACIAL SURGERY",
     },
+
     gallery: {
       eyebrow: "SURGICAL RESULTS",
       heading: "Surgical Cases",
@@ -238,74 +245,73 @@ contact: {
       showAll: "Show All Services",
     },
 
-footer: {
-  doctorName: ["Dr. Abolfazl", "Mohammad Salehi"],
-  identityLabel: "DR. ABOLFAZL MOHAMMAD SALEHI",
-  specialty: "Oral & Maxillofacial Surgeon",
-  statement:
-    "Specialized knowledge, precision in treatment, and a commitment to patients' health and well-being.",
-  quickAccess: "QUICK LINKS",
-  locationsTitle: "CLINIC LOCATIONS",
-  closing: "Your trust is our most valuable asset.",
-  copyright: "All rights reserved.",
-  designedBy: "DESIGNED & DEVELOPED BY",
-  developer: "Design & Development: Mehdi Rajabzadeh",
-  mapLink: "View on Google Maps",
-  navigationLabel: "Quick links",
-  links: [
-    { label: "Home", href: "#home" },
-    { label: "About the Doctor", href: "#about" },
-    { label: "Specialized Services", href: "#services" },
-    { label: "Surgical Results", href: "#gallery" },
-    { label: "Contact", href: "#contact" },
-  ],
-  clinics: {
-    qazvin: {
-      city: "Qazvin",
-      address:
-        "Fourth Floor, Ahoura Complex (Razi Insurance), near Iranian Shopping Center, between Adl Square and Mir Emad Square, Adl Street, Qazvin, Iran",
+    footer: {
+      doctorName: ["Dr. Abolfazl", "Mohammad Salehi"],
+      identityLabel: "DR. ABOLFAZL MOHAMMAD SALEHI",
+      specialty: "Oral & Maxillofacial Surgeon",
+      statement:
+        "Specialized knowledge, precision in treatment, and a commitment to patients' health and well-being.",
+      quickAccess: "QUICK LINKS",
+      locationsTitle: "CLINIC LOCATIONS",
+      closing: "Your trust is our most valuable asset.",
+      copyright: "All rights reserved.",
+      designedBy: "DESIGNED & DEVELOPED BY",
+      developer: "Design & Development: Mehdi Rajabzadeh",
+      mapLink: "View on Google Maps",
+      navigationLabel: "Quick links",
+      links: [
+        { label: "Home", href: "#home" },
+        { label: "About the Doctor", href: "#about" },
+        { label: "Specialized Services", href: "#services" },
+        { label: "Surgical Results", href: "#gallery" },
+        { label: "Contact", href: "#contact" },
+      ],
+      clinics: {
+        qazvin: {
+          city: "Qazvin",
+          address:
+            "Fourth Floor, Ahoura Complex (Razi Insurance), near Iranian Shopping Center, between Adl Square and Mir Emad Square, Adl Street, Qazvin, Iran",
+        },
+        tehran: {
+          city: "Tehran",
+          address:
+            "Unit 13, Fourth Floor, No. 45, Shahid Hassan Azari Street, above the mosque lane, after Bagh-e-Feyz intersection, Ashrafi Esfahani Avenue, Tehran, Iran",
+        },
+      },
     },
-    tehran: {
-      city: "Tehran",
-      address:
-        "Unit 13, Fourth Floor, No. 45, Shahid Hassan Azari Street, above the mosque lane, after Bagh-e-Feyz intersection, Ashrafi Esfahani Avenue, Tehran, Iran",
-    },
-  },
-},
 
-contact: {
-  eyebrow: "CONTACT & LOCATIONS",
-  title: "Contact the Clinics",
-  description:
-    "For further information, appointment coordination, and directions to the clinics, please use the contact details below.",
-  address: "Clinic Address",
-  postalCode: "Postal Code",
-  phone: "Phone Number",
-  mapLink: "Get Directions",
-  mapEmbed: "View Map on This Website",
-  mapAria: "Get directions to",
-  mapEmbedTitle: "Location map for",
-  note:
-    "Your trust and support throughout your care and treatment journey are truly valued.",
+    contact: {
+      eyebrow: "CONTACT & LOCATIONS",
+      title: "Contact the Clinics",
+      description:
+        "For further information, appointment coordination, and directions to the clinics, please use the contact details below.",
+      address: "Clinic Address",
+      postalCode: "Postal Code",
+      phone: "Phone Number",
+      mapLink: "Get Directions",
+      mapEmbed: "View Map on This Website",
+      mapAria: "Get directions to",
+      mapEmbedTitle: "Location map for",
+      note:
+        "Your trust and support throughout your care and treatment journey are truly valued.",
 
-  clinics: {
-    qazvin: {
-      number: "01",
-      city: "Qazvin",
-      name: "Dr. Abolfazl Mohammad Salehi's Clinic",
-      address:
-        "Fourth Floor, Ahoura Complex (Razi Insurance), near Iranian Shopping Center, between Adl Square and Mir Emad Square, Adl Street, Qazvin, Iran",
+      clinics: {
+        qazvin: {
+          number: "01",
+          city: "Qazvin",
+          name: "Dr. Abolfazl Mohammad Salehi's Clinic",
+          address:
+            "Fourth Floor, Ahoura Complex (Razi Insurance), near Iranian Shopping Center, between Adl Square and Mir Emad Square, Adl Street, Qazvin, Iran",
+        },
+        tehran: {
+          number: "02",
+          city: "Tehran",
+          name: "Dr. Abolfazl Mohammad Salehi's Clinic",
+          address:
+            "Unit 13, Fourth Floor, No. 45, Shahid Hassan Azari Street, above the mosque lane, after Bagh-e-Feyz intersection, Ashrafi Esfahani Avenue, Tehran, Iran",
+        },
+      },
     },
-    tehran: {
-      number: "02",
-      city: "Tehran",
-      name: "Dr. Abolfazl Mohammad Salehi's Clinic",
-      address:
-        "Unit 13, Fourth Floor, No. 45, Shahid Hassan Azari Street, above the mosque lane, after Bagh-e-Feyz intersection, Ashrafi Esfahani Avenue, Tehran, Iran",
-    },
-  },
-},
-
   },
 };
 

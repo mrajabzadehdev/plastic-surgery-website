@@ -13,6 +13,8 @@ function Header() {
   const { language, toggleLanguage } = useLanguage();
   const t = translations[language].navigation;
 
+  const isPersian = language === "fa";
+
   const handleCloseMenu = () => {
     setIsMenuOpen(false);
     menuButtonRef.current?.focus({ preventScroll: true });
@@ -54,15 +56,11 @@ function Header() {
       window.scrollY -
       headerHeight;
 
+    let extraOffset = 100;
 
-      
-let extraOffset = 100;
-
-if (targetId === "services" || targetId === "gallery") {
-  extraOffset = 40;
-}
-
-
+    if (targetId === "services" || targetId === "gallery") {
+      extraOffset = 40;
+    }
 
     window.scrollTo({
       top: targetPosition + extraOffset,
@@ -85,7 +83,11 @@ if (targetId === "services" || targetId === "gallery") {
   }, [isMenuOpen]);
 
   return (
-    <header className="site-header">
+    <header
+      className="site-header"
+      lang={language}
+      dir={isPersian ? "rtl" : "ltr"}
+    >
       <div className="header-container">
 
         {/* BRAND */}
@@ -96,11 +98,11 @@ if (targetId === "services" || targetId === "gallery") {
           onClick={handleDesktopNavigation}
         >
           <span className="brand-name">
-            Dr. Abolfazl Mohammad Salehi
+            {t.brandName}
           </span>
 
           <span className="brand-description">
-            ORAL & MAXILLOFACIAL SURGERY
+            {t.brandDescription}
           </span>
         </a>
 
@@ -150,12 +152,12 @@ if (targetId === "services" || targetId === "gallery") {
             className="language-switch"
             onClick={toggleLanguage}
             aria-label={
-              language === "fa"
+              isPersian
                 ? "Switch language to English"
                 : "تغییر زبان به فارسی"
             }
           >
-            {language === "fa" ? "EN" : "FA"}
+            {isPersian ? "EN" : "FA"}
           </button>
 
           <a
@@ -169,7 +171,7 @@ if (targetId === "services" || targetId === "gallery") {
               className="consultation-arrow"
               aria-hidden="true"
             >
-              {language === "fa" ? "←" : "→"}
+              {isPersian ? "←" : "→"}
             </span>
           </a>
         </div>
@@ -182,12 +184,12 @@ if (targetId === "services" || targetId === "gallery") {
             className="language-switch"
             onClick={toggleLanguage}
             aria-label={
-              language === "fa"
+              isPersian
                 ? "Switch language to English"
                 : "تغییر زبان به فارسی"
             }
           >
-            {language === "fa" ? "EN" : "FA"}
+            {isPersian ? "EN" : "FA"}
           </button>
 
           <button
