@@ -340,15 +340,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   min-height: 100px;
   margin-top: 24px;
   padding: 18px 20px;
-
   border-top: 1px solid var(--footer-border);
   text-align: center;
 }
-
 
 .site-footer__closing p {
   margin: 0;
@@ -581,6 +578,7 @@
     animation-iteration-count: 1 !important;
   }
 }
+
 /* =========================================
    LANGUAGE DIRECTION
 ========================================= */
@@ -633,4 +631,28 @@
 .site-footer:dir(ltr) .site-footer__copyright,
 .site-footer:dir(ltr) .site-footer__developer {
   text-align: left;
+}
+
+/* =========================================
+   PERSIAN IDENTITY LABEL
+========================================= */
+
+.site-footer:dir(rtl) .site-footer__identity-label {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.9;
+  text-align: right;
+  margin-bottom: 9px;
+  color: var(--footer-gold-light);
+}
+
+/* Persian label on smaller screens */
+
+@media (max-width: 650px) {
+  .site-footer:dir(rtl) .site-footer__identity-label {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
 }

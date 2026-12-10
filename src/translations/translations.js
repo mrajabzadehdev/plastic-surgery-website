@@ -1,3 +1,4 @@
+
 const translations = {
   fa: {
     navigation: {
@@ -31,23 +32,56 @@ const translations = {
       eyebrow: "درباره پزشک",
       index: "۰۱",
       heading: "نگاهی نزدیک‌تر به",
-      headingHighlight: "تخصص و رویکرد درمانی",
+      headingHighlight: "مسیر علمی و حرفه‌ای",
+
       name: "دکتر ابوالفضل محمد صالحی",
-      specialty: "متخصص جراحی دهان، فک و صورت",
+      specialty: "متخصص جراحی دهان، فک و صورت | دارای بورد تخصصی",
+
       description:
-        "در جراحی‌های دهان، فک و صورت، شناخت دقیق شرایط هر بیمار و انتخاب روش درمان متناسب با نیازهای او اهمیت ویژه‌ای دارد. رویکرد درمانی در این حوزه بر پایه ارزیابی تخصصی، دقت در تصمیم‌گیری و توجه به شرایط فردی بیماران شکل می‌گیرد.",
-      detailNumber1: "۰۱",
-      detailTitle1: "تخصص اصلی",
-      detailDescription1: "جراحی دهان، فک و صورت",
-      detailNumber2: "۰۲",
-      detailTitle2: "حوزه فعالیت",
-      detailDescription2: "جراحی‌های تخصصی دهان، فک و صورت",
-      detailNumber3: "۰۳",
-      detailTitle3: "رویکرد درمانی",
-      detailDescription3: "ارزیابی دقیق و انتخاب روش متناسب با شرایط بیمار",
+        "دکتر ابوالفضل محمد صالحی، متخصص جراحی دهان، فک و صورت، تحصیلات پزشکی عمومی و تخصصی خود را در دانشگاه علوم پزشکی شهید بهشتی به پایان رسانده‌اند. ایشان علاوه بر تجربه فعالیت دانشگاهی، از سال ۱۳۹۳ تاکنون در زمینه جراحی‌های تخصصی دهان، فک و صورت فعالیت حرفه‌ای داشته‌اند.",
+
+      timelineHeading: "سوابق تحصیلی و حرفه‌ای",
+
+      timeline: [
+        {
+          number: "۰۱",
+          period: "۱۳۷۵ تا ۱۳۸۱",
+          title: "دوره پزشکی عمومی",
+          description:
+            "پذیرش در دانشگاه علوم پزشکی شهید بهشتی در سال ۱۳۷۵ و فارغ‌التحصیلی در سال ۱۳۸۱.",
+        },
+        {
+          number: "۰۲",
+          period: "۱۳۸۸ تا ۱۳۹۳",
+          title: "تخصص جراحی دهان، فک و صورت",
+          description:
+            "پذیرش در دوره تخصصی دانشگاه علوم پزشکی شهید بهشتی در سال ۱۳۸۸، فارغ‌التحصیلی در سال ۱۳۹۳ و اخذ بورد تخصصی.",
+        },
+        {
+          number: "۰۳",
+          period: "چهار سال فعالیت دانشگاهی",
+          title: "عضویت در هیئت علمی دانشگاه",
+          description:
+            "عضویت در هیئت علمی دانشگاه علوم پزشکی قزوین به مدت چهار سال.",
+        },
+        {
+          number: "۰۴",
+          period: "از سال ۱۳۹۳ تاکنون",
+          title: "فعالیت تخصصی و تجربه بالینی",
+          description:
+            "فعالیت مستمر در حوزه جراحی دهان، فک و صورت و انجام هزاران عمل جراحی.",
+        },
+      ],
+
+      experienceNumber: "هزاران",
+      experienceTitle: "تجربه در جراحی دهان، فک و صورت",
+      experienceDescription: "تجربه انجام هزاران عمل جراحی از سال ۱۳۹۳ تاکنون.",
+
       button: "مشاهده خدمات تخصصی",
+
       imageAlt: "پرتره دکتر ابوالفضل محمد صالحی، متخصص جراحی دهان، فک و صورت",
-      imageCaption: "متخصص جراحی دهان، فک و صورت",
+
+      imageCaption: "ORAL & MAXILLOFACIAL SURGERY",
     },
 
     gallery: {
@@ -89,7 +123,7 @@ const translations = {
 
     footer: {
       doctorName: ["دکتر ابوالفضل", "محمد صالحی"],
-      identityLabel: "DR. ABOLFAZL MOHAMMAD SALEHI",
+      identityLabel: "معرفی پزشک",
       specialty: "متخصص جراحی دهان، فک و صورت",
       statement: "دانش تخصصی، دقت در درمان و تعهد به سلامت و رضایت بیماران.",
       quickAccess: "دسترسی سریع",
@@ -187,24 +221,56 @@ const translations = {
       eyebrow: "ABOUT THE DOCTOR",
       index: "01",
       heading: "A Closer Look at",
-      headingHighlight: "Expertise & Treatment Approach",
+      headingHighlight: "Academic & Professional Journey",
+
       name: "Dr. Abolfazl Mohammad Salehi",
-      specialty: "Oral & Maxillofacial Surgeon",
+      specialty: "Oral & Maxillofacial Surgeon | Board Certified",
+
       description:
-        "In oral and maxillofacial surgery, understanding each patient's individual condition and selecting an appropriate treatment approach are essential. Care is guided by specialized assessment, careful clinical decision-making, and attention to each patient's needs.",
-      detailNumber1: "01",
-      detailTitle1: "Primary Specialty",
-      detailDescription1: "Oral & Maxillofacial Surgery",
-      detailNumber2: "02",
-      detailTitle2: "Practice Area",
-      detailDescription2: "Specialized Oral and Maxillofacial Procedures",
-      detailNumber3: "03",
-      detailTitle3: "Treatment Approach",
-      detailDescription3:
-        "Careful assessment and individualized treatment planning",
+        "Dr. Abolfazl Mohammad Salehi completed his undergraduate medical education and specialist training at Shahid Beheshti University of Medical Sciences. In addition to his academic experience, he has been practicing in the field of oral and maxillofacial surgery since 2014.",
+
+      timelineHeading: "Academic & Professional Background",
+
+      timeline: [
+        {
+          number: "01",
+          period: "1996 – 2002",
+          title: "General Medical Education",
+          description:
+            "Admitted to Shahid Beheshti University of Medical Sciences in 1996 and graduated in 2002.",
+        },
+        {
+          number: "02",
+          period: "2009 – 2014",
+          title: "Oral & Maxillofacial Surgery Residency",
+          description:
+            "Admitted to the specialist training program at Shahid Beheshti University of Medical Sciences in 2009, graduated in 2014, and obtained specialist board certification.",
+        },
+        {
+          number: "03",
+          period: "Four Years of Academic Experience",
+          title: "University Faculty Member",
+          description:
+            "Served as a faculty member at Qazvin University of Medical Sciences for four years.",
+        },
+        {
+          number: "04",
+          period: "Since 2014",
+          title: "Professional Surgical Practice",
+          description:
+            "Continued professional practice in oral and maxillofacial surgery, with thousands of surgical procedures performed.",
+        },
+      ],
+
+      experienceNumber: "Thousands",
+      experienceTitle: "Oral & Maxillofacial Surgical Procedures",
+      experienceDescription: "Extensive surgical experience since 2014.",
+
       button: "Explore Specialized Services",
+
       imageAlt:
         "Portrait of Dr. Abolfazl Mohammad Salehi, Oral and Maxillofacial Surgeon",
+
       imageCaption: "ORAL & MAXILLOFACIAL SURGERY",
     },
 
@@ -247,7 +313,7 @@ const translations = {
 
     footer: {
       doctorName: ["Dr. Abolfazl", "Mohammad Salehi"],
-      identityLabel: "DR. ABOLFAZL MOHAMMAD SALEHI",
+      identityLabel: "ABOUT THE DOCTOR",
       specialty: "Oral & Maxillofacial Surgeon",
       statement:
         "Specialized knowledge, precision in treatment, and a commitment to patients' health and well-being.",

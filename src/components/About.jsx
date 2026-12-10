@@ -1,3 +1,4 @@
+
 import "./About.css";
 
 import { useLanguage } from "../context/LanguageContext";
@@ -8,24 +9,6 @@ function About() {
   const t = translations[language].about;
 
   const isPersian = language === "fa";
-
-  const details = [
-    {
-      number: t.detailNumber1,
-      title: t.detailTitle1,
-      description: t.detailDescription1,
-    },
-    {
-      number: t.detailNumber2,
-      title: t.detailTitle2,
-      description: t.detailDescription2,
-    },
-    {
-      number: t.detailNumber3,
-      title: t.detailTitle3,
-      description: t.detailDescription3,
-    },
-  ];
 
   return (
     <section
@@ -40,7 +23,9 @@ function About() {
 
         <div className="about-content">
           <div className="about-heading">
-            <span className="about-eyebrow">{t.eyebrow}</span>
+            <span className="about-eyebrow">
+              {t.eyebrow}
+            </span>
 
             <span className="about-index" aria-hidden="true">
               {t.index}
@@ -52,32 +37,67 @@ function About() {
             <span>{t.headingHighlight}</span>
           </h2>
 
-          <span className="about-divider"></span>
+          <span className="about-divider" />
 
           <h3>{t.name}</h3>
 
-          <p className="about-description">{t.specialty}</p>
+          <p className="about-description">
+            {t.specialty}
+          </p>
 
-          <p className="about-text">{t.description}</p>
+          <p className="about-text">
+            {t.description}
+          </p>
 
-          {/* Professional Information */}
+          {/* Academic & Professional Timeline */}
 
-          <div className="about-details">
-            {details.map((detail) => (
-              <div className="about-detail" key={detail.number}>
-                <span className="about-detail-number">{detail.number}</span>
+          <div className="about-timeline">
+            <div className="about-timeline-heading">
+              <span>{t.timelineHeading}</span>
+            </div>
 
-                <div>
-                  <h4>{detail.title}</h4>
-                  <p>{detail.description}</p>
-                </div>
-              </div>
-            ))}
+            <div className="about-timeline-list">
+              {t.timeline.map((item, index) => (
+                <article
+                  className="about-timeline-item"
+                  key={item.number ?? index}
+                >
+                  <div className="about-timeline-marker">
+                    <span>{item.number}</span>
+                  </div>
+
+                  <div className="about-timeline-content">
+                    <span className="about-timeline-period">
+                      {item.period}
+                    </span>
+
+                    <h4>{item.title}</h4>
+
+                    <p>{item.description}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+
+          {/* Professional Experience Highlight */}
+
+          <div className="about-experience">
+            <div className="about-experience-number">
+              {t.experienceNumber}
+            </div>
+
+            <div className="about-experience-content">
+              <strong>{t.experienceTitle}</strong>
+              <p>{t.experienceDescription}</p>
+            </div>
           </div>
 
           <a href="#services" className="about-button">
             {t.button}
-            <span aria-hidden="true">{isPersian ? "←" : "→"}</span>
+            <span aria-hidden="true">
+              {isPersian ? "←" : "→"}
+            </span>
           </a>
         </div>
 
@@ -93,10 +113,17 @@ function About() {
           </div>
 
           <div className="about-image-caption">
-            <span>{t.imageCaption}</span>
+            <span>
+              {isPersian
+                ? "جراحی دهان، فک و صورت"
+                : "ORAL & MAXILLOFACIAL SURGERY"}
+            </span>
           </div>
 
-          <span className="about-image-decoration" aria-hidden="true" />
+          <span
+            className="about-image-decoration"
+            aria-hidden="true"
+          />
         </div>
       </div>
     </section>
